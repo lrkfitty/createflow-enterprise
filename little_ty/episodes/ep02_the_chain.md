@@ -12,7 +12,7 @@
 
 | # | Time | Shot | Line |
 |---|---|---|---|
-| 1 | 0:00–0:06 | **HOOK.** Ty on the court with a ball under his arm, to camera. A low, rusty hoop behind him. | **LITTLE TY:** I remember being 10 years old. Behind my grandma's house was a court with a hoop so low, even I could dunk. |
+| 1 | 0:00–0:08 | **HOOK.** Ty on the court with a ball under his arm, to camera. A low, rusty hoop behind him. | **LITTLE TY:** Everybody who grew up in the 2000s got a "getting chased by a dog" story. Do kids even get chased by dogs anymore? *(beat)* Here's mine. I was 10. Behind my grandma's house was a court with a hoop so low, even I could dunk. |
 | 2 | 0:06–0:11 | Pan to the chain-link fence beside the court. A big dog on a chain, barking and lunging. The chain rattles every time it hits the end. | **LITTLE TY (V.O.):** And right next to it, the meanest dog in Elkhart. On a chain. Thank God for the chain. |
 | 3 | 0:11–0:17 | The game. Tub dribbling, facing the rim, his back to the fence. Monty guarding him. Ty standing at the top, not moving. | **MONTY:** Ty, get back on D! **LITTLE TY:** I don't do "back." I'm a shooter. **MONTY:** You a SITTER. |
 | 4 | 0:17–0:23 | Close on Ty, to camera, while the game goes on behind him. Bark-rattle, bark-rattle on the soundtrack. | **LITTLE TY:** Everybody else was hooping. I was listening. Bark, rattle. Bark, rattle. Rattle mean he still on the chain. |
