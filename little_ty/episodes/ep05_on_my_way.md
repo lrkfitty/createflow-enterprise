@@ -1,4 +1,4 @@
-# Little Ty — Ep. 03: "On My Way"
+# Little Ty — Ep. 05: "On My Way"
 
 **Runtime:** about 60 seconds · **Format:** 9:16 reel · **Rating:** grown
 **Setting:** Grandma and Grandpa's living room, a Saturday in 2001. Ty is 10.
@@ -13,8 +13,8 @@
 
 | # | Time | Shot | Line |
 |---|---|---|---|
-| 1 | 0:00–0:06 | **HOOK.** Close-up on Little Ty, to camera. | **LITTLE TY:** I remember in 2001, my daddy called and said the four most dangerous words in the 90s: |
-| 2 | 0:06–0:09 | Grandma's kitchen phone, the long curly cord. Dad's voice only. | **DAD (V.O.):** Ay, lil man. I'm on my way. |
+| 1 | 0:00–0:06 | **HOOK.** Close-up on Little Ty, to camera. | **LITTLE TY:** I remember being little, and my daddy called and said the most dangerous sentence in Elkhart: |
+| 2 | 0:06–0:09 | Grandma's kitchen phone, the long curly cord. Dad's voice only. | **DAD (V.O.):** Ay, lil man. I'm 'bout to be on my way. |
 | 3 | 0:09–0:14 | Ty standing at the living room window with a duffel bag, shoes already on, Sunday-best shirt. Grandpa in his recliner, watching TV. | **GRANDPA:** Boy, move from in front of my TV. **LITTLE TY:** I can't. He on his way. |
 | 4 | 0:14–0:19 | Grandma walks through with a plate. | **GRANDMA:** Baby, come eat. **LITTLE TY:** I'll eat at my daddy's. **GRANDPA:** *(under his breath)* Then you gon' starve. |
 | 5 | 0:19–0:24 | Ty, to camera. | **LITTLE TY:** Everybody in Elkhart knew my daddy. Everybody saw my daddy. Except me. |
@@ -45,4 +45,5 @@ About 175 spoken words with a silent time-lapse in the middle, so it breathes.
 
 - **Characters:** Ty, Grandpa and Grandma all have character sheets. Dad is voice only, so no design is needed.
 - **Sets:** Grandma and Grandpa's living room is already designed. Add an angle on the front window, which shows the street outside.
-- **Running gag:** "I'm on my way" can come back in later episodes, every time Dad calls.
+- **Running gag:** "I'm 'bout to be on my way" (Ty's dad's real line) can come back in later episodes, every time Dad calls.
+- **Made up, to check with Ty:** Grandpa giving up his chair at the end. In real life Ty just gave up waiting. Swap in what really happened if it's better.

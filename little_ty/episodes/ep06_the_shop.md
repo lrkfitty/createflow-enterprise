@@ -1,4 +1,4 @@
-# Little Ty — Ep. 04: "The Shop"
+# Little Ty — Ep. 06: "The Shop"
 
 **Runtime:** about 60 seconds · **Format:** 9:16 reel · **Rating:** grown
 **Setting:** Mom's salon ("The Shop"), a Saturday in 2001, then Ty's classroom on Monday. Ty is 10.

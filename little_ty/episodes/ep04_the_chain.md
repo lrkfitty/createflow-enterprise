@@ -1,4 +1,4 @@
-# Little Ty — Ep. 02: "The Chain"
+# Little Ty — Ep. 04: "The Chain"
 
 **Runtime:** about 60 seconds · **Format:** 9:16 reel · **Rating:** grown
 **Setting:** The basketball court behind Grandma's house, summer 2001, then Grandma's backyard and porch. Ty is 10. Tub and Monty are the older cousins.

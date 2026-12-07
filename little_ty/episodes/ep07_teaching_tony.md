@@ -1,4 +1,4 @@
-# Little Ty — Ep. 05: "Teaching Tony"
+# Little Ty — Ep. 07: "Teaching Tony"
 
 **Runtime:** about 60 seconds · **Format:** 9:16 reel · **Rating:** grown
 **Setting:** The kitchen table at Mom's townhouse, 2001, the first time Tony comes over. Ty is 10.
