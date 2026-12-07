@@ -13,7 +13,7 @@
 
 | # | Time | Shot | Line |
 |---|---|---|---|
-| 1 | 0:00–0:06 | **HOOK.** Close-up on Little Ty, to camera. | **LITTLE TY:** I remember being little, and my daddy called and said the most dangerous sentence in Elkhart: |
+| 1 | 0:00–0:06 | **HOOK.** Close-up on Little Ty, to camera. | **LITTLE TY:** I remember being little, and my daddy would say what all dads that never showed up would say: |
 | 2 | 0:06–0:09 | Grandma's kitchen phone, the long curly cord. Dad's voice only. | **DAD (V.O.):** Ay, lil man. I'm 'bout to be on my way. |
 | 3 | 0:09–0:14 | Ty standing at the living room window with a duffel bag, shoes already on, Sunday-best shirt. Grandpa in his recliner, watching TV. | **GRANDPA:** Boy, move from in front of my TV. **LITTLE TY:** I can't. He on his way. |
 | 4 | 0:14–0:19 | Grandma walks through with a plate. | **GRANDMA:** Baby, come eat. **LITTLE TY:** I'll eat at my daddy's. **GRANDPA:** *(under his breath)* Then you gon' starve. |
