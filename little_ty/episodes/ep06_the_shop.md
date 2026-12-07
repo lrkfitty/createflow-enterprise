@@ -12,7 +12,7 @@
 
 | # | Time | Shot | Line |
 |---|---|---|---|
-| 1 | 0:00–0:06 | **HOOK.** Ty sweeping hair off the floor with a push broom, to camera. | **LITTLE TY:** Growing up a 90s baby, my mama's shop was where I got my real education. School taught me math. The shop taught me men. |
+| 1 | 0:00–0:06 | **HOOK.** Ty sweeping hair off the floor with a push broom, to camera. | **LITTLE TY:** I remember being little, my mama's shop was where I got my real education. School taught me math. The shop taught me men. |
 | 2 | 0:06–0:12 | The front door bangs open. The Late Lady rushes in, purse flying, still talking. An older client under a hooded dryer doesn't look up. | **LATE LADY:** Neicy, girl, I know I'm late, but you will NOT believe what Darnell did! **MISS BERNICE:** You late every Saturday, and Darnell do the same thing every Saturday. |
 | 3 | 0:12–0:19 | Ty, to camera, leaning on the broom. | **LITTLE TY:** By ten, I knew three rules. Never call her after ten. Never lie about your car. And never let her find out from her cousin. |
 | 4 | 0:19–0:25 | Mom at her station with a client in the chair. The client's eyes follow Ty across the room. | **CLIENT:** Neicy, how old your son now? **MOM:** *(not looking up)* Ten. **CLIENT:** Mm. He gon' be handsome. |
