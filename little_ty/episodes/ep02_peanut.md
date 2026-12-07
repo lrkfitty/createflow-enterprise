@@ -22,7 +22,7 @@
 | 6 | 0:24–0:28 | The dog steps out of the gate. Tub looks at Monty. | **TUB:** On three, we walk. Slow. One… |
 | 7 | 0:28–0:30 | Monty is already gone. Dust where he was standing. | **TUB:** MONTY! |
 | 8 | 0:30–0:38 | **THE RUN.** Ty takes off. He passes Tub. He passes Monty. Glasses flying off and caught in mid-air. Freeze pop still in his hand. Slow-motion, church-choir "AAAAH" on the soundtrack. He hits the chain-link fence and goes over it in one move. | **LITTLE TY:** *(voice-over, calm)* Tyree can't run? Tyree can't RUN? |
-| 9 | 0:38–0:44 | Ty on the other side of the fence, breathing hard. Tub and Monty climb over after him, out of breath. The dog trots up to the fence, wagging its tail. A tiny old lady (Miss Pearl) yells from her porch. | **MISS PEARL:** PEANUT! Get your behind in this yard! |
+| 9 | 0:38–0:44 | Ty on the other side of the fence, breathing hard. Tub and Monty climb over after him, out of breath. The dog trots up to the fence, wagging its tail. A screen door bangs somewhere off screen. | **MISS PEARL (O.S.):** PEANUT! Get your behind in this yard! |
 | 10 | 0:44–0:49 | The three boys look at each other. | **TUB:** …That's Miss Pearl's dog. **LITTLE TY:** Peanut bit me in 1997! **MONTY:** Peanut don't even got no teeth no more! |
 | 11 | 0:49–0:54 | Tub catching his breath, grinning. | **TUB:** Nah, but you see that? Ty CAN run. Only when a dog coming. |
 | 12 | 0:54–1:00 | Ty, to camera, glasses back on crooked, freeze pop melted down his arm. Smash cut to black. Title card: **LITTLE TY** | **LITTLE TY:** And that's how a roast becomes a family tradition. They told that story at every cookout until 2014. |
@@ -38,12 +38,12 @@ About 230 spoken words, so the delivery has to be quick. If it runs long, cut li
 | **Little Ty** | 1, 3, 5, 8, 10, 12 | Deadpan storyteller. Line 5 is dead serious. Line 8 starts calm and builds to outrage on "RUN?" Line 10 is panicked and high-pitched. |
 | **Tub** | 2, 4, 6, 7, 10, 11 | The leader, the one who thinks he's in charge. Laughs at his own jokes. "MONTY!" is pure betrayal. |
 | **Monty** | 2, 4, 10 | The fast mouth. Quick, a little higher than Tub. He was gone before anybody counted. |
-| **Miss Pearl** | 9 | Tiny old lady with a huge voice. Not scared of anything. |
+| **Miss Pearl** | 9 | Off screen, voice only. A tiny old lady with a huge voice. Not scared of anything. |
 
 ---
 
 ## Production notes
 
-- **New characters needed:** Tub, Monty, Miss Pearl, and Peanut (a medium-size, scruffy, friendly-looking mutt, gray around the muzzle). Their looks aren't designed yet.
+- **New design needed:** only Peanut (a medium-size, scruffy, friendly-looking mutt, gray around the muzzle). Tub and Monty already have character sheets, and Miss Pearl is off screen, so she doesn't need one.
 - **Sets:** the cousins' block is already designed. Add an angle on Miss Pearl's porch and the chain-link fence.
 - **Sound:** a growl, sneaker squeaks, a choir "AAAAH" during the slow-motion run, and a chain-link fence rattle.

@@ -43,6 +43,6 @@ About 175 spoken words with a silent time-lapse in the middle, so it breathes.
 
 ## Production notes
 
-- **New characters needed:** Grandpa (flat-top, always has an attitude) and Grandma (a young grandma with no gray hair). Both are in the "not designed yet" list in `cast.json`. Dad is voice only, so no design is needed.
+- **Characters:** Ty, Grandpa and Grandma all have character sheets. Dad is voice only, so no design is needed.
 - **Sets:** Grandma and Grandpa's living room is already designed. Add an angle on the front window, which shows the street outside.
 - **Running gag:** "I'm on my way" can come back in later episodes, every time Dad calls.
